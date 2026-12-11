@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<title>Mohd Saqib | Portfolio</title>
+<style>
+:root{--bg:#f6f8fc;--surface:#fff;--ink:#172238;--muted:#68758b;--line:#e4e9f1;--blue:#4263eb;--teal:#0e9f8a;--shadow:0 14px 40px #24365b12}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1040px,91%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#ffffffeb;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:18px;font-weight:850;letter-spacing:.4px}.brand span{color:var(--blue)}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--blue)}
+button,.btn{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:10px 14px}.btn.primary{background:var(--blue);color:white;border-color:var(--blue);font-weight:700}.btn:hover,button:hover{filter:brightness(.97);transform:translateY(-1px)}
+.hero{padding:76px 0 65px;display:grid;grid-template-columns:1.25fr .75fr;gap:55px;align-items:center}.eyebrow{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--teal);font-weight:800}.hero h1{font-size:clamp(40px,6vw,61px);line-height:1.1;letter-spacing:-2px;margin:13px 0}.hero h1 span{color:var(--blue)}.intro{font-size:17px;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.photo-wrap{justify-self:center;text-align:center}.photo-frame{width:245px;height:285px;border-radius:25px;background:linear-gradient(145deg,#e5ebff,#d9f5ef);border:6px solid white;box-shadow:var(--shadow);overflow:hidden;display:grid;place-items:center;position:relative}.photo-frame img{width:100%;height:100%;object-fit:cover;display:none}.photo-placeholder{padding:20px;color:#53617b}.photo-placeholder strong{display:block;font-size:48px;color:#7890d9;line-height:1.2}.photo-placeholder small{display:block;font-size:12px;margin-top:9px}.photo-caption{font-size:12px;color:var(--muted);margin-top:12px}.photo-upload{margin-top:9px;font-size:12px}
+section{padding:38px 0}.section-head{margin-bottom:20px}.section-head h2{font-size:29px;letter-spacing:-.7px;margin:5px 0}.section-head p{margin:0;color:var(--muted)}.about{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow)}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}.chip{background:#eef2ff;color:#4059bb;border-radius:99px;padding:6px 12px;font-size:12px;font-weight:650}.chip.green{background:#e8f8f4;color:#087d6d}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:var(--shadow);transition:.2s}.project:hover{transform:translateY(-3px)}.project-top{display:flex;justify-content:space-between;align-items:center;gap:10px}.project-icon{width:45px;height:45px;border-radius:13px;background:#edf1ff;color:var(--blue);display:grid;place-items:center;font-size:21px}.project h3{font-size:21px;margin:17px 0 7px}.project p{color:var(--muted);margin:0}.stack{font-size:12px;color:var(--teal);font-weight:700;margin-top:15px}
+.contact-card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:var(--shadow);display:grid;grid-template-columns:.8fr 1.2fr;gap:30px}.contact-info p{color:var(--muted)}.contact-info a{color:var(--blue)}form{display:grid;gap:12px}.field{display:grid;gap:5px}.field label{font-size:12px;font-weight:700;color:var(--muted)}input,textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px 13px;background:#fbfcff;color:var(--ink);font:inherit;outline:none}input:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #4263eb18}textarea{min-height:120px;resize:vertical}.submit-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.form-note{font-size:11px;color:var(--muted)}footer{padding:28px 0;color:var(--muted);font-size:12px;border-top:1px solid var(--line);margin-top:35px}
+@media(max-width:740px){.hero{grid-template-columns:1fr;gap:35px;padding-top:52px}.photo-wrap{grid-row:1}.photo-frame{width:205px;height:235px}.projects{grid-template-columns:1fr}.contact-card{grid-template-columns:1fr}.navlinks{gap:13px}.navlinks a:nth-child(2){display:none}}
+@media(max-width:430px){.navlinks{gap:10px;font-size:12px}.hero h1{letter-spacing:-1px}.section-head h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap">
+ <a class="brand" href="#home">MOHD SAQIB<span>.</span></a>
+ <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+ <a class="btn" href="#contact">Get in touch</a>
+</nav></header>
+<main>
+<section class="wrap hero" id="home">
+ <div>
+  <div class="eyebrow">Java · .NET · SQL · C-DAC PGCP-AC</div>
+  <h1>Hi, I'm Mohd<br><span>Saqib.</span></h1>
+  <p class="intro">Computer Science graduate with a focus on software development, Java, .NET technologies and database systems. Currently pursuing PGCP-AC at C-DAC Noida.</p>
+  <div class="actions"><a class="btn primary" href="#projects">Explore my projects</a><a class="btn" href="#contact">Contact me</a></div>
+ </div>
+ <div class="photo-wrap">
+  <div class="photo-frame">
+   <img id="profilePhoto" alt="Mohd Saqib profile photo">
+   <div class="photo-placeholder" id="photoPlaceholder"><strong>MS</strong><b>Your photo goes here</b><small>Upload a professional profile picture</small></div>
+  </div>
+  <label class="btn photo-upload" for="photoInput">＋ Add your photo</label>
+  <input id="photoInput" type="file" accept="image/*" hidden>
+  <div class="photo-caption">Profile photo · Preview only in this browser</div>
+ </div>
+</section>
+<section class="wrap" id="about">
+ <div class="section-head"><div class="eyebrow">A little about me</div><h2>About Me</h2></div>
+ <div class="about">
+  <p style="margin:0;color:var(--muted)">I hold a B.Tech in Computer Science and Engineering from FG(I)ET, affiliated with AKTU. My technical interests include Java application development, C#/.NET web applications, SQL databases and backend engineering. I am currently pursuing the PGCP-AC programme at C-DAC Noida.</p>
+  <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">C#</span><span class="chip">ASP.NET MVC</span><span class="chip">MySQL</span><span class="chip">SQL Server</span><span class="chip green">PGCP-AC · C-DAC</span></div>
+ </div>
+</section>
+<section class="wrap" id="projects">
+ <div class="section-head"><div class="eyebrow">Selected work</div><h2>Projects</h2><p>Two projects highlighting .NET and Java development.</p></div>
+ <div class="projects">
+  <article class="project">
+   <div class="project-top"><div class="project-icon">▦</div><span class="chip">.NET Project</span></div>
+   <h3>Learning Management System</h3>
+   <p>A web-based Learning Management System developed as an academic project. The application focuses on organizing learning-related information and supporting management through a database-driven web interface.</p>
+   <div class="stack">C# · ASP.NET MVC · JavaScript · HTML · CSS · Bootstrap · Microsoft SQL Server</div>
+  </article>
+  <article class="project">
+   <div class="project-top"><div class="project-icon">⌘</div><span class="chip green">Java Project</span></div>
+   <h3>HireSphere — Workforce Management</h3>
+   <p>A workforce management application concept designed to organize employee information, roles, attendance and work-related records through a structured backend and database.</p>
+   <div class="stack">Java · Spring Boot · Spring Data JPA · REST API · MySQL</div>
+  </article>
+ </div>
+</section>
+<section class="wrap" id="contact">
+ <div class="section-head"><div class="eyebrow">Get in touch</div><h2>Contact Me</h2><p>Have a question or want to discuss an opportunity? Send me a message.</p></div>
+ <div class="contact-card">
+  <div class="contact-info"><h3 style="margin-top:0">Let's connect.</h3><p>Feel free to reach out regarding Java, .NET, SQL, software development or collaboration.</p><p><b>Email</b><br><a id="emailDisplay" href="mailto:your.email@example.com">your.email@example.com</a></p><p class="form-note">Update the email address in the HTML code to your preferred contact email.</p></div>
+  <form id="contactForm" action="Mainpage">
+   <div class="field"><label for="name">Your name</label><input id="name" name="name" placeholder="Enter your name" required></div>
+   <div class="field"><label for="email">Your email</label><input id="email" name="email" type="email" placeholder="Enter your email address" required></div>
+   <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" placeholder="What is this regarding?" required></div>
+   <div class="field"><label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message..." required></textarea></div>
+   <div class="submit-row"><button class="btn primary" type="submit">Send message ↗</button><span class="form-note" id="formStatus">Opens your email application to send the message.</span></div>
+  </form>
+ </div>
+</section>
+</main>
+<footer><div class="wrap" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><span>© <span id="year"></span> Mohd Saqib</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+// Profile photo preview: choose an image from your device.
+const photoInput=document.getElementById('photoInput');
+photoInput.addEventListener('change',function(){
+ const file=this.files&&this.files[0];if(!file)return;
+ if(!file.type.startsWith('image/')){alert('Please choose an image file.');return;}
+ const reader=new FileReader();reader.onload=e=>{
+  const img=document.getElementById('profilePhoto');img.src=e.target.result;img.style.display='block';
+  document.getElementById('photoPlaceholder').style.display='none';
+ };reader.readAsDataURL(file);
+});
+// Replace this address with your own email before publishing.
+const portfolioEmail='husainsaqib14@gmail.com';
+document.getElementById('emailDisplay').textContent=portfolioEmail;
+document.getElementById('emailDisplay').href='mailto:'+portfolioEmail;
+document.getElementById('contactForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ if(portfolioEmail==='your.email@example.com'){
+  document.getElementById('formStatus').textContent='Please replace your.email@example.com in the HTML with your email address first.';return;
+ }
+ const name=document.getElementById('name').value.trim();
+ const email=document.getElementById('email').value.trim();
+ const subject=document.getElementById('subject').value.trim();
+ const message=document.getElementById('message').value.trim();
+ const body=`Name: ${name}\nEmail: ${email}\n\n${message}`;
+ window.location.href=`mailto:${portfolioEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+ document.getElementById('formStatus').textContent='Your email application should open with the message ready to send.';
+});
+</script>
+</body>
+</html>
